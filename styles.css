@@ -59,6 +59,10 @@ img{
   font-weight: 700;
   font-size: 22px;
   margin-bottom: 18px;
+  &:hover{
+    cursor: pointer;
+    color: hsl(47, 88%, 63%);
+  }
 }
 
 .description{
